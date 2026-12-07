@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tidewater Cup — Harbor City vs Ember Rovers</title>
+<style>
+  html, body {
+    margin: 0;
+    min-height: 100%;
+    background: #071424;
+    color: #d7e6f5;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  main {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 18px 12px 24px;
+    box-sizing: border-box;
+  }
+  h1 {
+    margin: 0;
+    font-size: 20px;
+    letter-spacing: 0.14em;
+    color: #ffd166;
+  }
+  p {
+    margin: 0;
+    font-size: 14px;
+    color: #9db8d2;
+  }
+  canvas {
+    width: min(960px, 96vw);
+    height: auto;
+    border: 2px solid #1d3a5f;
+    border-radius: 10px;
+    box-shadow: 0 18px 50px rgba(0, 0, 0, 0.45);
+    background: #12283f;
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>TIDEWATER CUP</h1>
+  <p>Harbor City (you, teal) against Ember Rovers. Three minutes, seven a side, one cup.</p>
+  <canvas id="pitch" width="960" height="600" aria-label="Tidewater Cup soccer game"></canvas>
+  <p>WASD or arrows to move · Shift to sprint · Space to pass · hold K to shoot · L to tackle · click the pitch to run there</p>
+</main>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
